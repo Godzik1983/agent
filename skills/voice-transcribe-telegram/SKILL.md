@@ -1,14 +1,15 @@
 ---
 name: voice-transcribe-telegram
-description: Transcribe inbound voice/audio files (especially Telegram .ogg/.opus voice messages) into text using OpenAI Audio Transcriptions API. Use when user sends a voice note and asks to convert it to text, summarize spoken content, or extract key points from audio.
+description: Transcribe inbound voice/audio files (especially Telegram .ogg/.opus voice messages) into text using local faster-whisper (offline, no cloud API). Use when user sends a voice note and asks to convert it to text, summarize spoken content, or extract key points from audio.
 ---
 
 Transcribe Telegram voice messages to text.
 
 ## Requirements
 
-- `OPENAI_API_KEY` in environment.
 - Python 3.8+.
+- ffmpeg installed.
+- `faster-whisper` installed in local venv (`/root/.openclaw/workspace/.venv`).
 
 ## Usage
 
