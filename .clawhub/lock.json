@@ -4,6 +4,10 @@
     "fal-ai": {
       "version": "0.1.0",
       "installedAt": 1773171928685
+    },
+    "skill-scanner": {
+      "version": "0.1.2",
+      "installedAt": 1773239522533
     }
   }
 }
