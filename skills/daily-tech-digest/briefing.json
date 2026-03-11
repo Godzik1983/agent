@@ -1,0 +1,21 @@
+{
+  "briefing": {
+    "name": "Daily Tech Digest",
+    "schedule": "0 20 * * *",
+    "channels": ["telegram"],
+    "sources": [
+      { "type": "telegram", "id": "@techcrunch" },
+      { "type": "telegram", "id": "@wired" },
+      { "type": "telegram", "id": "@techmeme" }
+    ],
+    "format": {
+      "sections": [
+        { "name": "🔥 Главное за день", "max_items": 3 },
+        { "name": "📱 Технологии", "max_items": 5 },
+        { "name": "💼 Бизнес", "max_items": 3 }
+      ],
+      "include_links": true,
+      "max_summary_length": 200
+    }
+  }
+}
