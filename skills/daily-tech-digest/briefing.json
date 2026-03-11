@@ -4,9 +4,14 @@
     "schedule": "0 20 * * *",
     "channels": ["telegram"],
     "sources": [
-      { "type": "telegram", "id": "@techcrunch" },
-      { "type": "telegram", "id": "@wired" },
-      { "type": "telegram", "id": "@techmeme" }
+      { "type": "telegram", "id": "@denReymer" },
+      { "type": "telegram", "id": "@neurohub" },
+      { "type": "telegram", "id": "@prog_ai" },
+      { "type": "telegram", "id": "@its_capitan" },
+      { "type": "telegram", "id": "@sukhov_ai" },
+      { "type": "telegram", "id": "@ai_weekly_digest" },
+      { "type": "telegram", "id": "@neural_university_webinar" },
+      { "type": "telegram", "id": "@neural_houses" }
     ],
     "format": {
       "sections": [
