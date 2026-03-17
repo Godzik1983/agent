@@ -37,3 +37,13 @@ Use this skill for real browser interaction.
 - Prefer rendered page content from snapshot over raw HTML fetch when they differ.
 - Capture key facts, prices, dates, and links from visible UI.
 - Report blockers clearly: login walls, captcha, geo restrictions, permission prompts.
+
+## Output requirement
+
+- Final result must be **text data** read from pages (not screenshots).
+- For multiple sites, return a structured text summary per site:
+  - Site URL
+  - Key extracted facts (bullets)
+  - Important links found
+  - Short note on confidence/completeness
+- If data is missing due to access limits, state that explicitly in text.
