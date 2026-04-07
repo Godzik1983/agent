@@ -35,6 +35,13 @@ Things like:
 
 - Preferred style: женский голос (по умолчанию для голосовых ответов)
 
+## Browser Sessions
+
+- MAX Web auth session is persisted in OpenClaw browser profile:
+  - Profile: `openclaw`
+  - User data dir: `/root/.openclaw/browser/openclaw/user-data`
+- This keeps login state between runs, so QR re-scan is usually not required.
+
 ## Why Separate?
 
 Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
